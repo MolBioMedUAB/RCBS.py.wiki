@@ -4,4 +4,4 @@ The present page and subpages will be used to create a notebook to store all the
 
 # Index
 
-- [QM/MM Setup]()
+- [QM/MM Setup](https://github.com/dynamicsUAB/RCBS.py/wiki/QM-MM-Setup)
